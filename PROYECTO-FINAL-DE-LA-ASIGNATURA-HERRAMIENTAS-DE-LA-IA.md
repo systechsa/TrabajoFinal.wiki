@@ -35,9 +35,9 @@ Descripción del dataset usado /
             Trabajamos con los datos en visualizaciones
                 Importamos las librerías matplotlib.pyplot as plt
                 Importamos las librerías import pygwalker as pyg
-                Importamos las librerías from bokeh.plotting import figure, show from bokeh.models import ColumnDataSource from bokeh.io import      
-1output_notebook
-            En el cmd añadimos los cambios al repositorio de GitHub
+                Importamos las librerías from bokeh.plotting import figure, show from bokeh.models import ColumnDataSource 
+                from bokeh.io import output_notebook
+             En el cmd añadimos los cambios al repositorio de GitHub
                 git add .
                 git commit -m “cambios”
                 git push origin main
