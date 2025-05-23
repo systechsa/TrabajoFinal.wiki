@@ -7,9 +7,9 @@ Implementar un sistema de factura ayuda a optimizar los procesos internos, pero 
 
 **Matplotlib** es una biblioteca de visualización de dato en Python, creada por John D. Hunter en 2003, su nombre viene de MATLAB plotting, permite generar   gráficos en dos dimensiones, histogramas, diagramas de barras, gráficos de dispersión, etc, similar a MATLAB, pero en entorno de código abierto, es decir, visualizaciones de alta calidad de datos, empelada en áreas como la ciencia de datos y el análisis de datos. La forma estándar de importar matplotib es con la abreviatura plt, sintaxis de pyplot. Actualmente, se usa en el campo de machine learning, física y finanzas.
 
-**Bokeh **es una biblioteca de visualización interactiva para Python, permite crear gráficos modernos y dinámicos en navegadores web, proviene del término fotográfico japones boke, hace referencia a la capacidad de la librería para enfocar lo importante en visualizaciones, destacando por su flexibilidad y rendimiento con datos grandes, desarrollado en el 2012 por la empresa Continuum Analytics, actualmente Anaconda. ``
+**Bokeh** es una biblioteca de visualización interactiva para Python, permite crear gráficos modernos y dinámicos en navegadores web, proviene del término fotográfico japones boke, hace referencia a la capacidad de la librería para enfocar lo importante en visualizaciones, destacando por su flexibilidad y rendimiento con datos grandes, desarrollado en el 2012 por la empresa Continuum Analytics, actualmente Anaconda. ``
 
-**PyWalker **es una herramienta de visualizaciones y exploración de datos intergradas en Python, su origen del nombre combina Python con Walker (explorador), hace mención a la función de caminar o navegar por los datos, es de código abierto, usa en el análisis rápido de datos, lanzada públicamente en el 2022 por Kanaries.````
+**PyWalker** es una herramienta de visualizaciones y exploración de datos intergradas en Python, su origen del nombre combina Python con Walker (explorador), hace mención a la función de caminar o navegar por los datos, es de código abierto, usa en el análisis rápido de datos, lanzada públicamente en el 2022 por Kanaries.````
 
 ## 3.  Descripción del dataset usado /
 
